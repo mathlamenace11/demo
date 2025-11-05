@@ -1,0 +1,29 @@
+@Demo.ApiRest_HostAddress = http://localhost:5199
+
+GET {{Demo.ApiRest_HostAddress}}/api/libraries
+Accept: application/json
+
+###
+
+POST {{Demo.ApiRest_HostAddress}}/api/libraries
+Content-Type: application/json
+
+{
+  "Name": "Demo"
+}
+
+###
+
+PUT {{Demo.ApiRest_HostAddress}}/api/libraries/1
+Content-Type: application/json
+
+{
+  "Name": "Demo12345"
+}
+
+###
+
+GET {{Demo.ApiRest_HostAddress}}/api/libraries/10
+
+###
+DELETE {{Demo.ApiRest_HostAddress}}/api/libraries/1
